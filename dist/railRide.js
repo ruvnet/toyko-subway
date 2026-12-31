@@ -86,8 +86,8 @@ export function ride({g,s,nodes,write,read,T,notify}){
        notify()
       }else if(z.source==='between'){
        const text=T('Motion estimate · low confidence','動きで推定 · 低信頼度')
-       const msg=candidate?.ready?T('Check station · ','駅を確認 · ')+label(path[candidate.index]):text
-   if(notice!==msg||before!==(candidate?.ready?candidate.index:null)){notice=msg;notify()}
+       const msg=candidate?.ready?T('Check station · ','駅を確認 · ')+label(record.path[candidate.index]):text
+       if(notice!==msg){notice=msg;notify()}
       }
      }
      beginSense()

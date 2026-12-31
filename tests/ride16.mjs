@@ -58,3 +58,33 @@ assert(!JSON.stringify(saved.get('ride15')).includes('latitude'))
 a.correct(r.path.length-1);assert(!a.record);assert(!load().record)
 await a.start(legs);a.clear();assert(!load().record)
 console.log('Passed trip recovery, repeated GPS fixes, paused transfers, route sharing, persistence and arrival checks.')
+
+// A motion worker can report the same segment many times while GPS is absent.
+// Its callback runs outside fix(), including when its message is unchanged.
+let worker,updates=0
+globalThis.window={DeviceMotionEvent:class{},addEventListener(){},removeEventListener(){}}
+globalThis.Worker=class{
+ constructor(){worker=this}
+ postMessage({token}){this.token=token}
+ terminate(){}
+}
+const moving=ride({g,nodes,s:{ja:false},read:(_,fallback)=>fallback,write(){},T:x=>x,notify(){updates++}})
+await moving.start(legs)
+const between={source:'between',i:0,confidence:42,token:worker.token}
+const emit=data=>worker.onmessage({data})
+const initial=updates
+emit({...between,token:worker.token-1})
+assert.equal(updates,initial)
+emit(between)
+assert.equal(moving.notice,'Motion estimate · low confidence')
+for(let i=0;i<20;i++)emit(between)
+assert.equal(updates,initial+1)
+assert.equal(moving.record.at,0)
+emit({...between,alert:true})
+assert.equal(moving.notice,'Possible stop · verify sign')
+assert.equal(updates,initial+2)
+assert.equal(moving.record.at,0)
+moving.pause()
+emit(between)
+assert.equal(updates,initial+2)
+console.log('Passed motion prompt deduplication, alert delivery and stale event checks.')
