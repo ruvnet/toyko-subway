@@ -1,0 +1,31 @@
+# Dependencies and local environments
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.openai/
+.sites-*
+
+# Private signing material and development output
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+*.key
+xcuserdata/
+DerivedData/
+ios/*.xcodeproj/
+
+# Local exports and upstream data caches
+*.osm
+*.osm.pbf
+frame*.png
+tools/shibuya/*.glb
+tools/shibuya/*.b3dm
+tools/shibuya/node_modules/
+# dist/ contains the shipped application and must stay tracked.
