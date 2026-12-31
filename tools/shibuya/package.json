@@ -1,0 +1,1 @@
+{"type":"module","private":true,"scripts":{"build":"esbuild main.js --bundle --format=esm --minify --target=safari16 --splitting --outdir=../../dist/shibuya","test":"node test.mjs"},"dependencies":{"@ruvector/rvf-wasm":"0.1.13","esbuild":"0.28.2","three":"0.182.0"},"devDependencies":{"@napi-rs/canvas":"^1.2.1","webgpu":"^0.6.2"}}

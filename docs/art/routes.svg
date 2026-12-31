@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="name detail">
+<title id="name">Shibuya to Asakusa by three planning objectives</title>
+<desc id="detail">Balanced takes an estimated 32 minutes with one transfer. Fewest stops takes 34 with two transfers. The direct Ginza Line takes 36 with none. Bar length represents estimated time.</desc>
+<style>
+text{font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.trip0{animation:run0 14s linear infinite}
+@keyframes run0{0%,5%{transform:translateX(0)} 77%,96%{transform:translateX(576px);opacity:1}99%,100%{transform:translateX(576px);opacity:0}}
+.trip1{animation:run1 14s linear infinite}
+@keyframes run1{0%,5%{transform:translateX(0)} 81.5%,96%{transform:translateX(612px);opacity:1}99%,100%{transform:translateX(612px);opacity:0}}
+.trip2{animation:run2 14s linear infinite}
+@keyframes run2{0%,5%{transform:translateX(0)} 86%,96%{transform:translateX(648px);opacity:1}99%,100%{transform:translateX(648px);opacity:0}}
+}
+</style>
+<rect width="1200" height="430" rx="23" fill="#fcf8ef"/>
+<g font-family="sans-serif" fill="#112b45">
+<text x="42" y="56" font-weight="700" font-size="28">Shibuya <tspan fill="#53687e" font-weight="400"> 渋谷 </tspan> → Asakusa <tspan fill="#53687e" font-weight="400"> 浅草</tspan></text>
+<text x="1153" y="54" font-size="18" letter-spacing="2" font-weight="700" text-anchor="end" fill="#53687e">ESTIMATED JOURNEY TIME</text>
+<path d="M42 79H1153M42 195H1153M42 299H1153" fill="none" stroke="#dad6d1" stroke-width="2"/>
+<g transform="translate(0 143)">
+<text x="42" y="-5" font-size="27" font-weight="700">Balanced</text>
+<text x="42" y="26" font-size="21" fill="#455872">13 stops · 1 transfer</text>
+<line x1="319" x2="967" stroke="#ddd9d2" stroke-width="3"/>
+<path d="M319 0H643" fill="none" stroke="#8265bc" stroke-width="12" />
+<text x="481" y="-21" font-weight="700" font-size="20" text-anchor="middle">Z</text><circle cx="355" r="2.8" fill="white"/><circle cx="391" r="2.8" fill="white"/><circle cx="427" r="2.8" fill="white"/><circle cx="463" r="2.8" fill="white"/><circle cx="499" r="2.8" fill="white"/><circle cx="535" r="2.8" fill="white"/><circle cx="571" r="2.8" fill="white"/><circle cx="607" r="2.8" fill="white"/><circle cx="319" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M643 0H751" fill="none" stroke="#65748a" stroke-width="5" stroke-dasharray="4 6"/>
+<text x="697" y="-21" font-weight="700" font-size="20" text-anchor="middle">Walk</text><circle cx="643" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M751 0H895" fill="none" stroke="#dc4d59" stroke-width="12" />
+<text x="823" y="-21" font-weight="700" font-size="20" text-anchor="middle">A</text><circle cx="787" r="2.8" fill="white"/><circle cx="823" r="2.8" fill="white"/><circle cx="859" r="2.8" fill="white"/><circle cx="751" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/><circle cx="895" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<circle class="trip0" cx="319" r="12" fill="#112c44" stroke="#fffdf8" stroke-width="4"/>
+<text x="1153" y="10" text-anchor="end" font-size="36" font-weight="700">32 <tspan font-size="22">min</tspan></text>
+</g>
+<g transform="translate(0 246)">
+<text x="42" y="-5" font-size="27" font-weight="700">Fewest stops</text>
+<text x="42" y="26" font-size="21" fill="#455872">12 stops · 2 transfers</text>
+<line x1="319" x2="967" stroke="#ddd9d2" stroke-width="3"/>
+<path d="M319 0H535" fill="none" stroke="#8265bc" stroke-width="12" />
+<text x="427" y="-21" font-weight="700" font-size="20" text-anchor="middle">Z</text><circle cx="355" r="2.8" fill="white"/><circle cx="391" r="2.8" fill="white"/><circle cx="427" r="2.8" fill="white"/><circle cx="463" r="2.8" fill="white"/><circle cx="499" r="2.8" fill="white"/><circle cx="319" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M535 0H607" fill="none" stroke="#65748a" stroke-width="5" stroke-dasharray="1 4"/>
+<text x="571" y="-21" font-weight="700" font-size="17" text-anchor="middle">Change</text><circle cx="535" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M607 0H715" fill="none" stroke="#519a3d" stroke-width="12" />
+<text x="661" y="-21" font-weight="700" font-size="20" text-anchor="middle">S</text><circle cx="643" r="2.8" fill="white"/><circle cx="679" r="2.8" fill="white"/><circle cx="607" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M715 0H823" fill="none" stroke="#65748a" stroke-width="5" stroke-dasharray="4 6"/>
+<text x="769" y="-21" font-weight="700" font-size="20" text-anchor="middle">Walk</text><circle cx="715" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<path d="M823 0H931" fill="none" stroke="#dc4d59" stroke-width="12" />
+<text x="877" y="-21" font-weight="700" font-size="20" text-anchor="middle">A</text><circle cx="859" r="2.8" fill="white"/><circle cx="895" r="2.8" fill="white"/><circle cx="823" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/><circle cx="931" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<circle class="trip1" cx="319" r="12" fill="#112c44" stroke="#fffdf8" stroke-width="4"/>
+<text x="1153" y="10" text-anchor="end" font-size="36" font-weight="700">34 <tspan font-size="22">min</tspan></text>
+</g>
+<g transform="translate(0 349)">
+<text x="42" y="-5" font-size="27" font-weight="700">Fewest transfers</text>
+<text x="42" y="26" font-size="21" fill="#455872">18 stops · 0 transfers</text>
+<line x1="319" x2="967" stroke="#ddd9d2" stroke-width="3"/>
+<path d="M319 0H967" fill="none" stroke="#ef8a16" stroke-width="12" />
+<text x="643" y="-21" font-weight="700" font-size="20" text-anchor="middle">Ginza Line · G</text><circle cx="355" r="2.8" fill="white"/><circle cx="391" r="2.8" fill="white"/><circle cx="427" r="2.8" fill="white"/><circle cx="463" r="2.8" fill="white"/><circle cx="499" r="2.8" fill="white"/><circle cx="535" r="2.8" fill="white"/><circle cx="571" r="2.8" fill="white"/><circle cx="607" r="2.8" fill="white"/><circle cx="643" r="2.8" fill="white"/><circle cx="679" r="2.8" fill="white"/><circle cx="715" r="2.8" fill="white"/><circle cx="751" r="2.8" fill="white"/><circle cx="787" r="2.8" fill="white"/><circle cx="823" r="2.8" fill="white"/><circle cx="859" r="2.8" fill="white"/><circle cx="895" r="2.8" fill="white"/><circle cx="931" r="2.8" fill="white"/><circle cx="319" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/><circle cx="967" r="8" fill="#fffdf8" stroke="#122b44" stroke-width="4"/>
+<circle class="trip2" cx="319" r="12" fill="#112c44" stroke="#fffdf8" stroke-width="4"/>
+<text x="1153" y="10" text-anchor="end" font-size="36" font-weight="700">36 <tspan font-size="22">min</tspan></text>
+</g>
+</g></svg>

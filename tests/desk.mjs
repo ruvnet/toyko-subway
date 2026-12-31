@@ -1,0 +1,17 @@
+import {fares,diversion,nearest,vector,gateways} from '../dist/desk.js';
+import assert from 'node:assert/strict';
+import net from '../dist/network.json' with {type:'json'};
+import {planner} from '../dist/routing.mjs';
+import fs from 'node:fs';
+const route=planner(net);
+assert.equal(fares('178 209 209 178',false).diff,74);
+assert.equal(fares('178 209 209 178',true).diff,-226);
+for(const x of ['','0','-9','900000','¥300'])assert.equal(fares(x,false),null);
+let r=null;
+for(const t of [0,4000,9000])r=diversion(r,'G12',t,['G18']);
+assert.equal(r.count,3);assert.equal(diversion(r,'G18',12000,['G18']),null);
+assert.equal(diversion(r,'G12',45000,[]).count,1);
+for(const [id] of gateways)for(const s of net.stations)assert(route(s.id,id));
+const v=vector(Array(60).fill(.3));assert.equal(v.length,13);
+assert.equal(await nearest([{from:'G18',actual:'G17',vector:v},{from:'G18',actual:'G17',vector:v}],'G18',v,{module_or_path:fs.readFileSync('dist/vendor/ruvector_wasm_bg.wasm')}),'G17');
+console.log('Passed fare, diversion, WASM matching and 648 airport gateway cases');

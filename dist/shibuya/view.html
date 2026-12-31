@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1527">
+<title>Shibuya 3D · Tokyo Subway Explorer</title>
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="scene.css">
+</head>
+<body>
+<main>
+<div id="view" role="region" aria-label="Shibuya city model. Drag to orbit, pinch to zoom and move with two fingers. Use arrow keys to rotate and tilt." tabindex="0"></div>
+<div class="shade"></div>
+<header>
+<a class="glass square" href="../#station=G01" aria-label="Return to Shibuya station"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+<div><small>TOKYO <span> / </span> <span lang="ja">渋谷区</span></small><h1>Shibuya</h1></div>
+<button id="settings" class="square glass" aria-label="Scene settings"><svg viewBox="0 0 24 24"><path d="M3 6h6m4 0h8M3 12h11m4 0h3M3 18h3m4 0h11"/><circle cx="11" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></button>
+</header>
+<button id="compare" class="glass" aria-label="Compare image quality" hidden aria-pressed="false" aria-controls="wipe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M12 2v20M6 9v6m3-6v6"/></svg><span>Compare</span></button>
+<div id="wipe" hidden>
+<div id="rule"></div>
+<div class="sides"><span>Input</span><span>Enhanced</span></div>
+<input type="range" id="slice" min="0" max="100" value="50" aria-label="Image comparison divider">
+</div>
+<div id="loading" role="status">Building Shibuya…</div>
+<div id="pin" hidden><span></span><i></i></div>
+<aside>
+<button class="square glass" id="home" aria-label="Reset view"><svg viewBox="0 0 32 32" id="needle"><path fill="#ff704d" stroke="none" d="M16 1L23 26 16 21 9 26Z"/><path fill="#fff" stroke="none" d="M16 1V21L9 26Z"/></svg></button>
+<div class="glass group"><button class="square" id="plus" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><button class="square" id="minus" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button></div>
+<button class="square glass" id="locate" aria-label="Locate me once on device"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg></button></aside><div id="notice" role="status" hidden></div>
+<footer>
+<div class="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><span id="status">Illustrative model</span></div>
+<section class="glass" id="dock">
+<div class="title"><a class="station" href="../#station=G01" aria-label="Shibuya subway station">G<b>01</b></a><div aria-live="polite"><h2 id="place">Shibuya Crossing</h2><div id="caption">Hachikō Exit to QFRONT</div></div>
+<button id="list" aria-label="Nearby places"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg></button></div>
+<div class="actions"><button id="tour"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg><span>Fly over</span></button><button id="walk"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M5 13l2-4 6-2 3 5 4 1M13 7l-2 7 4 3 1 5M11 14l-5 7"/></svg><span>Preview walk</span></button></div>
+</section>
+</footer>
+<dialog id="panel"><div class="top"><h2 id="panelTitle">Scene settings</h2><button class="square" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+<div id="nearby"></div>
+<div id="options">
+<label>Light<select id="light"><option value="night">Blue hour</option><option value="day">Daylight</option></select></label>
+<label>Weather<select id="weather"><option value="clear">Clear</option><option value="rain">Rain</option></select></label>
+<label>Motion<select id="motion"><option value="on">Animated</option><option value="off">Still</option></select></label>
+<label>Quality<select id="quality"><option value="auto">Adaptive</option><option value="low">Battery saver</option><option id="fast" value="fast" hidden>Performance</option><option id="fine" value="fine" hidden>Quality</option><option id="high" value="high">High</option></select></label>
+<label id="detail" hidden>Sharpness <input id="sharpness" type="range" min="0" max="100" step="1" value="62"><output for="sharpness" id="level">62%</output></label>
+<p>Drag to orbit, pinch to zoom, slide two fingers to pan. Tap a spot to find its closest landmark. The compass resets the view.</p>
+<p id="stats"></p>
+<p id="guide">Adaptive adjusts resolution for smoother motion. Battery saver limits rendering to 24 frames per second.</p>
+<p>Illustrative scene with simulated activity. 730 of 1,647 heights are estimates. Blue hour uses AI generated façades. Signs, lighting and weather are artistic. The walking preview is for orientation only. Check street signs and signals.</p>
+<p>Daylight landmarks adapted from <a href="https://www.mlit.go.jp/plateau/" target="_blank" rel="noopener">Project PLATEAU, MLIT Japan</a>, Shibuya 2025. Reprojected mesh and texture atlas · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>© OpenStreetMap contributors · <a href="city.json" download>Map data</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a><br><a href="LICENSE.three.txt">Three.js</a> · <a href="LICENSE.ruvector.txt">RuVector</a></p>
+</div></dialog>
+</main><script type="module" src="main.js"></script>
+</body></html>

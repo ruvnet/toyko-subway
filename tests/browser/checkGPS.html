@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>Station detection tests</title><body>
+<h1>Mock GPS and motion tests</h1><output>Checking…</output>
+<script type="module">
+import {locator} from '../../dist/locator.js';
+import net from '../../dist/network.json' with {type:'json'};
+import {planner} from '../../dist/routing.mjs';
+const out=document.querySelector('output');const say=v=>out.textContent+=' '+v;
+const ok=(t,label)=>{if(!t)throw new Error('Failed '+label);say(label)};
+try{
+let cb,err,cancelled=false,pos;
+const geolocation={watchPosition(fn,bad){cb=fn;err=bad;cancelled=false;return 0},clearWatch(id){cancelled=id===0}};
+const q=t=>document.querySelector(t);
+const db=Object.fromEntries(net.stations.flatMap(s=>s.codes.map(c=>[c,s])));
+const state={code:'G18',station:db.G18};
+document.body.insertAdjacentHTML('beforeend','<dialog id="locator"></dialog><div id="navigator" hidden></div>');
+const api=locator({db,state,tr:a=>a,name:id=>db[id].en,select:k=>pos=k,render:()=>{},routeMap:{update(){},fit(){}},palette:{},toast:()=>{},plan:()=>{},geoProvider:()=>geolocation});
+api.open();q('#geoStart').click();
+const sim=(accuracy,latitude=35.709921,longitude=139.790308)=>cb({coords:{accuracy,latitude,longitude},timestamp:Date.now()});
+await sim(700);ok(q('#gpsText').textContent.includes('weak')&&!q('.choice[data-source=gps]'),'weak');
+await sim(10,50,120);ok(q('#gpsText').textContent.includes('Outside'),'distant');
+await sim(220);ok(q('#gpsText').textContent.includes('Several'),'ambiguous');
+await sim(8);ok(q('.choice[data-source=gps]').dataset.place==='G18'&&!pos,'GPS match');q('.choice[data-source=gps]').click();
+ok(cancelled&&pos==='G18','confirmed and stopped');
+await new Promise(f=>q('#locator').addEventListener('close',f,{once:true}));
+api.open();q('#geoStart').click();err({code:1});ok(cancelled&&q('#gpsText').textContent.includes('Location access is off'),'denied');
+q('#locator').close();say('PASSED')
+}catch(e){say(e.message);qClose()}
+function qClose(){document.querySelector('dialog')?.close()}
+</script></body>

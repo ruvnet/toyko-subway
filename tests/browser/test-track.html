@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><style>iframe{border:0;width:393px;height:841px}body{margin:0;display:flex}</style><iframe title="Mobile" src="../../dist/#route=G18,G19,balanced"></iframe><output>Pending</output><div><dialog id="locator"></dialog><div id="navigator"></div><div id="arrival" role="alert"></div><button id="testRide">Run GPS simulation</button></div><script type=module>
+const out=document.querySelector('output'),w=new Worker('../../dist/sense-worker.js',{type:'module'});
+let responses=0;w.onmessage=({data})=>{responses++;if(data.alert||data.failed||data.degraded){out.textContent=JSON.stringify(data);w.terminate()}else if(responses===100)out.textContent='No alert'};
+w.onerror=e=>out.textContent=e.message;w.postMessage({type:'start',i:0,steps:['G18','G19'].map(id=>({id,code:id,out:id}))});
+for(let i=0;i<100;i++)w.postMessage({type:'motion',now:i*1000,samples:new Float32Array(10).fill(i<85?.42:.02)})
+</script>
+<script type=module>
+import {locator} from '../../dist/locator.js';
+const db={G18:{id:"G18"},G19:{id:"G19"}},state={station:db.G18,code:'G18',route:{legs:[{codes:['G18','G19']}]},panel:'route'};
+const geo=await fetch('../../dist/stations.geo.json').then(r=>r.json());
+let fn;const api=locator({db,state,tr:a=>a,name:k=>k,routeMap:{refresh(){},fit(){},update(){}},palette:{},toast:()=>{},motionAPI:()=>null,geoProvider:()=>({watchPosition(f){fn=f;return 0},clearWatch(){}})});
+api.refresh();
+document.querySelector('#testRide').onclick=()=>{
+ api.open();document.querySelector('[data-place="G18"]').click();document.querySelector('[data-loc="motion"]').click();
+ const [latitude,longitude]=geo.G19[0][0];for(let i of [6000,1000])fn({timestamp:Date.now()-i,coords:{accuracy:5,speed:0,latitude,longitude}})
+}
+</script>

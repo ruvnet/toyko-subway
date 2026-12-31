@@ -1,0 +1,111 @@
+/* Tokyo night, vermilion and warm paper */
+:root{--paper:#f9f6ee;--ink:#111e36;--red:#d63927;--accent:#ff6652;--panel:#101d34;--stroke:#334764;--light:#213450;--shadow:0 10px 38px #01061450,0 1px 4px #01061438}
+header{background:#0a1429;border-color:#ffffff20}
+.brand img{filter:none}
+.brand strong{letter-spacing:-.06em;font-weight:700}
+.brand strong b{font-weight:700;color:#ff826d}
+.brand span{color:#e6dece;font-size:12px;letter-spacing:.21em}
+#clock{font-variant-numeric:tabular-nums;font-weight:700;align-items:center}
+#clock:before{content:"";width:7px;height:7px;border-radius:50%;background:#ff674e;box-shadow:0 0 0 4px #ff674e22;margin-right:6px}
+#clock span,#clock small{font-weight:400}
+#controls>div,.searchBox,#lines{background:#101f37ef;border-color:#b4c8e239}
+#controls button{color:#f4f2ed}
+#lines .disc{box-shadow:0 0 0 1px #ffffff2b,inset 0 1px 2px #ffffff61}
+#lines .all.selected{background:#fff5e7;color:#142039}
+#lines .linebtn[aria-pressed=true] .disc{outline:2px solid var(--paper);outline-offset:3px}
+#panel{background:linear-gradient(145deg,#172946,#0c182e);border-color:#ffffff30}
+#panel.station{background:var(--paper);color:var(--ink);--secondary:#525f73;--stroke:#182a4022;--light:#e8e8e3;border-color:#fffbef68}
+.stationBody{background:linear-gradient(105deg,#f9f6ee 50%,#f9f6eebb),url(waves.svg);position:relative}
+.station .panorama{border-bottom:4px solid var(--station)}
+.station .nameLine p{color:#4d5665;font-weight:500;letter-spacing:.16em}
+.station .nameLine h1{font-weight:700;letter-spacing:-.055em}
+.station .stationSign{box-shadow:0 0 0 1px #111e3621;background:#fffdf7}
+.station .stationLines button{background:#fffaf2;color:var(--ink);border-color:#182a4026}
+.station .stationLines button:only-child{background:none}
+.station .stationLines button svg,.station .neighbor>svg{color:#5a6c80}
+.station .stationLines button:hover,.station .localLinks a:hover,.station .book:hover,.station .neighbor:hover,.station .row:hover{background:#e6e3d9;color:var(--ink)}
+.station .book{color:var(--ink);background:#fffaf375;border-color:#19233c33;border-radius:50%}
+.station .on svg{color:var(--red);fill:var(--red)}
+.station button.nearby{background:#172a45;color:var(--paper);border-radius:11px;gap:10px;font-size:14px}
+.station .nearby svg{color:#ff9877}
+.station .nearby small{color:#dce4f2}
+.station .nearby:hover{background:#243f63}
+.station .localLinks a,.station .origin{background:#f7f3e9;color:#243753;border:1px solid #172a4526;font-weight:500}
+.station .actions button{border-radius:11px;background:#e1e5e7}
+.station .actions button:not(.primary):hover{background:#cdd7dd;color:var(--ink)}
+.station .actions .primary,.guideDetail .wide{background:#d63624;color:white;box-shadow:0 3px 8px #b52b1420}
+.station .actions .primary:hover,.guideDetail .wide:hover{background:#b62d1b}
+.station .adjacent{border-top:1px dashed #19233c47;position:relative}
+.station .adjacent h3{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#536176}
+.station .neighbor .tag{background:var(--clr);color:#0b1524}
+.station .neighbor+.neighbor{border-color:#1a2c4415}
+.station .grip i{background:#172a4555}
+.heading{background:#101d34f7}
+.heading h2{letter-spacing:-.035em}
+.heading h2:before{content:'';height:17px;width:5px;background:var(--accent);border-radius:4px}
+.categories button[aria-pressed=true]{background:#ffede0;color:#851e11}
+.guideRow{gap:9px;min-height:70px}
+.emblem{width:36px;height:36px;color:var(--tone)}
+.guideHero{position:relative;overflow:hidden;min-height:132px;padding-bottom:24px}
+.guideHero span{position:relative;z-index:1}
+.guideDetail .nameLine{align-items:start}
+.guideDetail .nameLine h2{font-size:25px}
+.guideTip{border-color:#ffa06d;background:#ffab7520;color:#ffe1bc}
+.passing{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.passing:after{content:'';position:absolute;bottom:0;left:0;width:100%;height:5px;border-top:1px solid #ffc194a6;background:repeating-linear-gradient(90deg,#081329 0 4px,transparent 4px 48px),linear-gradient(#0d1836 3px,transparent 3px)}
+.passing b{position:absolute;bottom:5px;left:0;width:64%;aspect-ratio:440/30;background:url(express.svg) center/contain no-repeat;transform:translateX(-110%)}
+.passing i{position:absolute;left:6%;top:-12px;width:6px;height:9px;background:#ffd4d8;border-radius:85% 0 90% 20%;transform:rotate(40deg);opacity:0}
+.passing i:nth-child(2){left:18%;--lag:-3s}
+.passing i:nth-child(3){left:40%;--lag:-1s}
+.passing i:nth-child(4){left:52%;--lag:-5s}
+.passing i:nth-child(5){left:70%;--lag:-2s}
+@media(min-width:971px){
+ nav{gap:3px;height:44px;background:#16233a;border-radius:24px;padding:4px}
+ nav button{padding:0 clamp(8px,1vw,18px);border-radius:22px;font-size:.85rem}
+ nav button[aria-current=page]{background:#f9f6ee;color:var(--ink)}
+ nav button[aria-current=page] svg{color:#d83626}
+ nav button[aria-current=page]:after{display:none}
+}
+@media(min-width:971px) and (max-width:1160px){.brand span,#clock span{display:none}.headerTools{gap:10px}}
+@media(max-width:760px){
+ .station.collapsed .nameLine:before{border-radius:11px;box-shadow:inset 0 -3px var(--station);background-position:center}
+ .station.collapsed .nameLine p{letter-spacing:.08em}
+ .station.collapsed .nameLine h1{font-size:1.23rem}
+ .station.collapsed .actions button{height:42px}
+ .station .stationBody{background:linear-gradient(100deg,#f9f6ee 45%,#f9f6eeb0),url(waves.svg)}
+ .station .panorama{border-radius:13px 13px 0 0;margin:0 10px}
+ .guideRow .emblem{width:30px;height:30px}
+ .guideHero{min-height:112px}
+}
+@media(max-width:359px){.guideRow .emblem{display:none}}
+@keyframes crossCity{0%{transform:translateX(-104%)}55%,100%{transform:translateX(162%)}}
+@keyframes blossom{0%{opacity:0;transform:translate(0,-5px) rotate(15deg)}14%{opacity:.9}45%{transform:translate(52px,64px) rotate(195deg)}75%{opacity:.8}100%{opacity:0;transform:translate(84px,183px) rotate(380deg)}}
+@keyframes skyline{from{transform:scale(1.015)}to{transform:scale(1.075) translateX(-1%)}}
+@keyframes surface{from{opacity:.25;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes openScene{from{opacity:.25;transform:translateY(-7px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .animate .passing b{animation:crossCity 13s linear infinite}
+ .animate .passing i{animation:blossom 7s linear var(--lag,0s) infinite}
+ .animate .panorama img{animation:skyline 18s ease-in-out infinite alternate}
+ .animate .station:not(.collapsed) .panorama{animation:openScene .33s ease-out}
+ .animate .guideRow:nth-child(-n+8),.animate .neighbor,.animate .leg{animation:surface .32s backwards}
+ .animate :is(.guideRow,.neighbor,.leg):nth-child(3){animation-delay:45ms}
+ .animate :is(.guideRow,.neighbor,.leg):nth-child(4){animation-delay:85ms}
+ .animate .guideRow:nth-child(n+5):nth-child(-n+8){animation-delay:115ms}
+ .animate .linebtn .disc{transition:transform .2s cubic-bezier(.2,.9,.35,1.6)}
+ .animate .linebtn:hover .disc{transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+#lines .all{padding:0 11px;border-radius:22px;font-size:13px}
+.localLinks a{font-size:12px;white-space:nowrap;padding:0 4px;flex:auto}
+.station .stationLines button:only-child{border-color:transparent}
+.station .nameLine .miniScene{display:none}
+@media(max-width:760px){
+ .station.collapsed .nameLine:before{display:none}
+ .station.collapsed .nameLine{padding-left:calc(clamp(59px,21vw,112px) + 12px);min-height:46px}
+ .station.collapsed .nameLine .miniScene{position:absolute;left:0;top:0;width:clamp(59px,21vw,112px);height:46px;background:var(--scene) center/cover;display:block;border-radius:9px;border-bottom:3px solid var(--station);overflow:hidden}
+ .miniScene .passing b{width:96%;bottom:2px}
+ .miniScene .passing:after{height:1px}
+ .miniScene i{display:none}
+ #lines .all{padding:0 9px}
+}

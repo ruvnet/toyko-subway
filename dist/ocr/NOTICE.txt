@@ -1,0 +1,15 @@
+On-device station sign recognition
+
+The browser worker uses the LSTM WebAssembly builds from tesseract.js-core 7.0.0
+(https://github.com/naptha/tesseract.js-core), distributed under Apache 2.0.
+The two .bin core files are losslessly gzip-compressed copies of the npm
+package's tesseract-core-lstm.wasm and tesseract-core-simd-lstm.wasm.
+The corresponding JavaScript loaders are unmodified.
+
+English recognition weights: eng.bin is the unmodified compressed
+4.0.0_best_int/eng.traineddata.gz from @tesseract.js-data/eng 1.0.0
+(https://github.com/naptha/tessdata). Tesseract and its English trained data
+use Apache 2.0 (see LICENSE-apache.txt). npm language packaging uses MIT.
+
+Decompression: fflate 0.8.4 UMD, copyright Arjun Barrett, MIT
+(see LICENSE-fflate.txt).

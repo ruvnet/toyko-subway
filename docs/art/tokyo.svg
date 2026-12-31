@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="454" viewBox="0 0 1200 454" role="img" aria-labelledby="name note">
+<title id="name">Tokyo Subway Explorer</title>
+<desc id="note">A Ginza Line train rolls past Tokyo Tower at sunset. An illuminated route connects Shibuya and Asakusa.</desc>
+<style>
+ text{font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+ .train{animation:journey 14s linear infinite}
+ .cloud{animation:wind 18s ease-in-out alternate infinite}
+ .beacon{animation:blink 2.4s ease-in-out infinite}
+ .track{animation:flow 3s linear infinite}
+ @keyframes journey{0%{transform:translateX(-990px)} 32%,53%{transform:translateX(0)} 88%,100%{transform:translateX(1210px)}}
+ @keyframes wind{to{transform:translateX(-44px)}}
+ @keyframes blink{50%{opacity:.25}}
+ @keyframes flow{to{stroke-dashoffset:-176}}
+ @media(prefers-reduced-motion:reduce){.train,.cloud,.beacon,.track{animation:none}}
+</style>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff5dc"/><stop offset=".62" stop-color="#ffe4bc"/><stop offset="1" stop-color="#fbab80"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f14531"/><stop offset="1" stop-color="#ff8b45"/></linearGradient>
+ <pattern id="lights" width="15" height="12" patternUnits="userSpaceOnUse"><rect width="15" height="12" fill="#172e47"/><rect x="3" y="2" width="7" height="4" fill="#b0c3c9" opacity=".48"/></pattern>
+ <g id="tower">
+  <path fill="#f7442c" d="M-6 0H6L9 82 14 133Q18 206 63 281H36L20 240H-20L-36 281H-63Q-18 206-14 133L-9 82Z"/>
+  <path fill="#ffefd5" d="M-6 17H6V27H-6ZM-7 41H7V53H-7ZM-8 67H8V77H-8ZM-12 107H12L14 129H-14ZM-18 168H18L23 190H-23ZM-31 218H31L39 232H-39Z"/>
+  <path d="M0 0V-14M-6 86L6 106-9 130 14 157-20 186 29 215-37 235M6 86L-6 106 9 130-14 157 20 186-29 215 37 235M-48 261Q-4 224 48 261" stroke="#763544" stroke-width="2.5" fill="none"/>
+  <path fill="#142c45" d="M-14 81H14L12 92H-12ZM-29 150H29L25 166H-25Z"/>
+  <path stroke="#ffdb99" stroke-width="4" d="M-21 157H21M-9 86H9"/>
+  <circle class="beacon" cy="-14" r="5" fill="#ff4031"/>
+ </g>
+ <g id="car">
+  <rect x="0" y="5" width="201" height="46" rx="7" fill="#f7ae2e"/>
+  <g fill="#132942"><rect x="14" y="14" width="22" height="18" rx="3"/><rect x="46" y="14" width="22" height="18" rx="3"/><rect x="78" y="14" width="22" height="18" rx="3"/><rect x="110" y="14" width="22" height="18" rx="3"/><rect x="142" y="14" width="22" height="18" rx="3"/><rect x="174" y="14" width="22" height="18" rx="3"/></g>
+  <path stroke="#e45622" stroke-width="4" d="M0 39H201"/>
+  <path stroke="#ffedb9" stroke-width="2" d="M0 36H201M41 11V48M70 11V48M137 11V48M165 11V48"/>
+  <path d="M12 3H189M24 53H51M147 53H174" stroke="#152941" stroke-width="5" stroke-linecap="round"/>
+ </g>
+</defs>
+<rect width="1200" height="430" fill="url(#sky)"/>
+<circle cx="933" cy="179" r="155" fill="url(#sun)"/>
+<g class="cloud" stroke="#fff4d9" stroke-linecap="round" stroke-width="10" opacity=".85">
+ <path d="M684 92H835M743 79H795M1052 137H1247M1124 124H1190M607 168H701"/>
+</g>
+<path fill="#c99083" d="M400 329L602 264 736 181 752 184 765 178 882 260 959 290 1200 208V335H400Z"/>
+<path fill="#fff4d6" d="M650 234L736 181 752 184 765 178 838 229 781 206 789 224 750 198 742 211 730 202 693 227 706 211Z"/>
+<g fill="#966474" opacity=".7"><rect x="575" y="264" width="17" height="70"/>
+<rect x="595" y="294" width="17" height="40"/>
+<rect x="615" y="272" width="17" height="62"/>
+<rect x="635" y="307" width="17" height="27"/>
+<rect x="655" y="290" width="17" height="44"/>
+<rect x="675" y="261" width="17" height="73"/>
+<rect x="695" y="257" width="17" height="77"/>
+<rect x="715" y="251" width="17" height="83"/>
+<rect x="735" y="299" width="17" height="35"/>
+<rect x="755" y="251" width="17" height="83"/>
+<rect x="775" y="253" width="17" height="81"/>
+<rect x="795" y="308" width="17" height="26"/>
+<rect x="815" y="253" width="17" height="81"/>
+<rect x="835" y="251" width="17" height="83"/>
+<rect x="855" y="300" width="17" height="34"/>
+<rect x="875" y="250" width="17" height="84"/>
+<rect x="895" y="255" width="17" height="79"/>
+<rect x="915" y="263" width="17" height="71"/>
+<rect x="935" y="286" width="17" height="48"/>
+<rect x="955" y="305" width="17" height="29"/>
+<rect x="975" y="267" width="17" height="67"/>
+<rect x="995" y="299" width="17" height="35"/>
+<rect x="1015" y="269" width="17" height="65"/>
+<rect x="1035" y="300" width="17" height="34"/>
+<rect x="1055" y="265" width="17" height="69"/>
+<rect x="1075" y="302" width="17" height="32"/>
+<rect x="1095" y="281" width="17" height="53"/>
+<rect x="1115" y="268" width="17" height="66"/>
+<rect x="1135" y="252" width="17" height="82"/>
+<rect x="1155" y="250" width="17" height="84"/>
+<rect x="1175" y="306" width="17" height="28"/>
+<rect x="1195" y="256" width="17" height="78"/></g>
+<g transform="translate(959 42)"><use xlink:href="#tower"/></g>
+<g fill="#374158"><rect x="603" y="280" width="24" height="54"/>
+<rect x="630" y="301" width="24" height="33"/>
+<rect x="657" y="285" width="24" height="49"/>
+<rect x="684" y="310" width="24" height="24"/>
+<rect x="711" y="298" width="24" height="36"/>
+<rect x="738" y="277" width="24" height="57"/>
+<rect x="765" y="275" width="24" height="59"/>
+<rect x="792" y="270" width="24" height="64"/>
+<rect x="819" y="304" width="24" height="30"/>
+<rect x="846" y="271" width="24" height="63"/>
+<rect x="873" y="272" width="24" height="62"/>
+<rect x="900" y="311" width="24" height="23"/>
+<rect x="927" y="272" width="24" height="62"/>
+<rect x="954" y="271" width="24" height="63"/>
+<rect x="981" y="305" width="24" height="29"/>
+<rect x="1008" y="270" width="24" height="64"/>
+<rect x="1035" y="273" width="24" height="61"/>
+<rect x="1062" y="279" width="24" height="55"/>
+<rect x="1089" y="295" width="24" height="39"/>
+<rect x="1116" y="308" width="24" height="26"/>
+<rect x="1143" y="282" width="24" height="52"/>
+<rect x="1170" y="304" width="24" height="30"/>
+<rect x="1197" y="283" width="24" height="51"/></g>
+<g fill="url(#lights)"><path d="M1067 327V205H1100V194H1111V205H1120V327ZM838 327V245H846V234H873V327ZM1141 327V236H1180V327ZM735 327V278H783V327Z"/></g>
+<path fill="#122942" d="M599 329V314H658V303H677V316H734V299H805V315H894V304H926V284H943V272H970V290H1012V308H1034V298H1124V305H1155V290H1200V430H0V329Z"/>
+<g fill="#102641">
+ <g transform="translate(55 44)"><rect x="0" y="0" width="34" height="34" rx="9" fill="#e94430"/><path fill="#fff5dc" d="M5 18Q5 6 17 6T29 18H5ZM6 21H28V24H6ZM10 26H24L26 29H8Z"/><path d="M12 14Q17 7 22 14" stroke="#e94430" stroke-width="2.5" fill="none"/></g>
+ <text x="105" y="69" font-size="19" letter-spacing="3" font-weight="700">東京地下鉄　 /　 TOKYO</text>
+ <text x="49" y="157" font-size="84" font-weight="800" letter-spacing="-4.5">Tokyo Subway</text>
+ <text x="49" y="238" font-size="84" font-weight="800" letter-spacing="-4.5">Explorer</text>
+ <text x="56" y="279" font-size="23" font-weight="600">13 lines　/　216 stations　/　291 station codes</text>
+</g>
+<rect y="329" width="1200" height="125" fill="#122942"/>
+<g transform="translate(0 294)">
+ <g class="train">
+  <g transform="translate(317 0)"><use xlink:href="#car"/></g>
+  <g transform="translate(522 0)"><use xlink:href="#car"/></g>
+  <g transform="translate(727 0)"><use xlink:href="#car"/></g>
+  <path d="M931 5H950Q960 6 965 23L970 41Q971 51 959 51H931Z" fill="#ffb735"/>
+  <path fill="#172c45" d="M940 13H960L967 33H940Z"/>
+  <path stroke="#fffbd9" stroke-width="5" d="M956 41H969"/>
+ </g>
+</g>
+<path stroke="#0e233b" stroke-width="7" d="M0 353H1200"/>
+<g transform="translate(0 405)" font-size="24" font-weight="700" fill="#fff5db">
+ <path d="M62 0H1135" stroke="#ffad31" stroke-width="7"/>
+ <path class="track" d="M62 0H1135" stroke="#ffedb0" stroke-width="3" stroke-dasharray="20 156"/>
+ <g fill="#102942"><rect x="90" y="-21" width="126" height="42"/><rect x="988" y="-21" width="125" height="42"/><rect x="503" y="-24" width="194" height="48" rx="23" stroke="#faac39" stroke-width="2"/></g>
+ <text x="152" y="8" text-anchor="middle">Shibuya</text><text x="600" y="8" text-anchor="middle" font-size="19" letter-spacing="2" fill="#ffcb75">GINZA LINE</text><text x="1050" y="8" text-anchor="middle">Asakusa</text>
+ <g fill="#fff9e7" stroke="#ffad31" stroke-width="6"><circle cx="61" r="26"/><circle cx="1137" r="26"/></g>
+ <g fill="#112841" font-size="18" text-anchor="middle"><text x="61" y="6">G01</text><text x="1137" y="6">G19</text></g>
+</g>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 30" width="440" height="30">
+<defs><pattern id="windows" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="7" y="1" rx="1" fill="#ffde92"/></pattern>
+<g id="car"><rect x="1" y="7" width="108" height="19" rx="3" fill="#c7d4e4"/><path fill="#253253" d="M3 10H107V19H3zM9 26H29V30H9zM81 26H101V30H81zM13 4H54V7H13z"/><rect x="10" y="11" width="89" height="7" fill="url(#windows)"/><path stroke="#8192ac" d="M19 9V26M29 9V26M79 9V26M89 9V26"/><path stroke="#ed473c" stroke-width="3" d="M1 21H109"/></g></defs>
+<path d="M5 24H428" stroke="#121c3c" stroke-width="5"/><use href="#car"/><use href="#car" x="110"/><use href="#car" x="220"/><use href="#car" x="330"/><path fill="#1f2343" d="M422 8H434L440 18H422Z"/><path d="M431 21H438" stroke="#fffecc" stroke-width="3"/></svg>

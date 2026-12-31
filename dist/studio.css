@@ -1,0 +1,101 @@
+.labBtn{color:#ffe0bb!important;background:linear-gradient(130deg,#3b2835,#23233e);border:1px solid #fe946766;border-radius:22px;padding:0 14px;font-weight:bold;white-space:nowrap}
+.labBtn b,.labHead b{color:#ff825e;font-size:19px}
+#studio{width:min(544px,96vw);max-height:90dvh;border-radius:25px;overflow:hidden;background:#101d32;box-shadow:0 20px 68px #02091899}
+#studio[open]{display:flex;flex-direction:column}
+.labHead,.fieldBar,.trace,.labTabs,.tripChoices,.metrics{display:flex;align-items:center;gap:7px}
+.labHead{justify-content:space-between;font-size:21px;font-weight:bold;letter-spacing:-.055em;padding:10px 13px 4px 20px}
+.labHead b{padding-right:6px}
+.labTabs{background:#101d32;padding:0 14px 10px;border-bottom:1px solid #ffffff24;gap:3px}
+.labContent{padding:16px 20px 25px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.labContent p{font-size:14px;line-height:1.47;color:#bccce4;margin:9px 0 14px}
+.labContent h2{font-size:23px;letter-spacing:-.04em}
+.labContent h3{margin:19px 0 8px;color:white;font-size:16px}
+.labArt{background:linear-gradient(90deg,#0a142dfc 0%,#10172cc4 38%,#0a132a20),url(panorama.svg) center/cover;border-radius:17px;padding:24px 14px 16px;margin-bottom:15px}
+.labArt small{color:#ffbba2;font-size:11px;letter-spacing:.12em;font-weight:bold;margin-bottom:10px}
+.labArt p{margin:5px 0;color:#fff;text-shadow:0 1px 5px #010817;max-width:75%}
+#studio button,#studio a,.facility{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;padding:8px 11px;min-height:44px;font-weight:700;text-decoration:none;color:#dceaff;font-size:14px;background:#233654;flex:1}
+#studio .labTabs button{font-size:13px;background:transparent;padding:0 6px}
+#studio .labClose{flex:none;width:44px;background:#1c2b44;border-radius:50%}
+#studio button:hover,#studio a:hover{background:#354a6b}
+#studio .chosen,#studio .labTabs .chosen{background:#ffeade;color:#8b301e}
+#studio .hot{background:#d83c28;color:white;width:100%;margin-top:12px;min-height:48px;font-size:16px}
+#studio .hot:hover{background:#ef503d}
+#studio label{font-size:13px;color:#bccde6;display:block}
+#studio select,#wish{display:block;appearance:auto;font:16px Inter,sans-serif;background:#0a1629;color:white;border:1px solid #465878;border-radius:12px;width:100%;padding:11px 6px;min-height:46px;margin-top:5px}
+#wish{padding-left:12px}
+#studio .pair,#studio .trio,.avoid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+#studio .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.exclude{margin:15px 0;font-size:14px}
+.exclude summary{cursor:pointer;padding:8px 0;color:#ffe4c1}
+.avoid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#studio .exclude label{display:flex;align-items:center;gap:4px;min-height:40px}
+.exclude input{width:19px;height:19px;accent-color:#fb7861}
+#answer{scroll-margin:10px}
+#answer:not(:empty){border-top:1px solid #455572;padding:16px 0}
+.excursion{border-left:2px dotted #86abc2;margin:8px 0 0 6px;padding:5px 0 6px 16px}
+.excursion h3{margin-top:12px}
+.excursion p{margin:4px 0}
+#studio .legPick{flex-wrap:wrap;justify-content:flex-start;width:100%;text-align:left}
+.fieldMap{position:relative;border-radius:18px;overflow:hidden;height:min(41dvh,408px);background:radial-gradient(#12294d,#071225);margin:8px 0}
+.fieldBar small{flex:2;text-align:right}
+#radius{accent-color:#ff725c;display:block;height:32px}
+.metrics{margin-top:14px}
+.metrics div{flex:1;text-align:center;padding:14px 2px;background:#1e314e;border-radius:13px;font-size:12px}
+.metrics b{display:block;color:#80ead4;font-size:clamp(13px,3.6vw,18px);margin-bottom:6px}
+.trace{justify-content:space-between;font-size:13px;border-bottom:1px solid #ffffff24;min-height:49px}
+.trace svg{width:51%}
+.facility{margin:8px 0;width:100%;font-size:13px}
+.station .facility{background:#e5ebeb;color:#123149}
+.station.collapsed .facility{display:none}
+body[data-sky=day] #map{filter:invert(.91) hue-rotate(173deg) saturate(1.4)}
+body[data-sky=day] header{background:#223f60}
+body[data-season=spring] .passing i{width:10px;height:12px;background:#ffbfda}
+body[data-season=fall] .passing i{background:#ff822c;width:13px;height:14px;clip-path:polygon(50% 0,62% 30%,94% 18%,81% 55%,99% 59%,62% 80%,45% 100%,40% 80%,0 60%,20% 52%,7% 19%,39% 34%)}
+body[data-season=off] .passing i{display:none}
+@media(max-width:1280px){.headerTools #clock{display:none}}
+@media(min-width:761px) and (max-width:1110px){.headerTools{gap:6px}.brand span{display:none}.labBtn{padding:0 9px}.headerTools #language svg{display:none}header nav{left:50%}}
+@media(max-width:760px){
+ #studio{width:100%;max-width:100%;margin:auto auto 0;border-radius:24px 24px 0 0;max-height:94dvh;padding-bottom:env(safe-area-inset-bottom)}
+ .labContent{padding:13px 15px 18px}
+ .labTabs{padding:0 9px 9px}
+ #studio .labTabs button{font-size:12px;padding:0 4px;white-space:nowrap}
+ .labBtn{gap:5px;height:40px!important;font-size:13px!important;padding:0 10px}
+ .headerTools{gap:9px}
+ #studio .tripChoices button{padding:6px 3px;font-size:13px}
+ .labArt{padding-top:16px}
+}
+@media(max-width:375px){.brand{font-size:15px;column-gap:5px}.labBtn{padding:0 6px}.headerTools{gap:3px}header{padding-inline:10px}.labBtn b{display:none}#language svg:first-child{display:none}}
+.native{margin:12px 0;color:#bbd6ff;font-size:14px}.native summary{cursor:pointer;padding:5px 0}
+.rankInfo{margin:0 0 12px;color:#ffd3a9;font-size:14px}
+.rankInfo summary{cursor:pointer;padding:8px 0}
+.phrase{padding:12px 0;border-bottom:1px solid #394a62}
+.phrase b{font-size:19px;line-height:1.6}
+@media(min-width:1281px) and (max-width:1440px){.headerTools #clock{display:none}}
+#studio .fieldBar button{padding:6px;flex:auto;min-width:43px}
+#studio .fieldBar small{font-size:11px}
+.demoTop,.demoChoices,.demoRead{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.demoTop{font:700 11px monospace;color:#ffc06d;letter-spacing:1px;margin-bottom:6px}
+.demoChoices{margin:10px 0}
+#studio .demoChoices button{flex:1;font-size:13px;padding:5px 2px}
+#studio .demoChoices [aria-pressed=true]{color:#101d32;background:#ffc06d}
+.demoGraph{background:linear-gradient(140deg,#223659,#111e35);border:1px solid #ffffff22;border-radius:17px;padding:15px;font-variant-numeric:tabular-nums}
+.demoGraph svg{width:100%;height:52px;display:block;margin-top:8px}
+.demoGraph input{width:100%;height:27px;display:block;margin:0;accent-color:#7ae4da}
+.demoLine{position:relative;margin:11px 18px 30px;height:5px;background:#ffab40}
+.demoLine span,.demoLine em{position:absolute;transform:translate(-50%,-50%);top:50%;background:white;color:#112037;border-radius:50%;border:3px solid #ffab40;font:bold 12px/30px monospace;width:36px;text-align:center}
+.demoLine em{width:13px;height:13px;background:#7ae4da;border:2px solid #132539;top:22px;box-shadow:0 0 10px #78ead6}
+.demoRead output,.demoCompare{color:#7ae4da;font:bold 14px monospace;white-space:pre}
+.demoRead small,.demoRead time{font-size:12px;color:#d2dff0}
+.demoStatus{font-weight:bold;min-height:2.7em;margin-top:14px}
+.demoCompare{font-size:13px}
+#studio .demoChoices .hot{margin:0;background:#d83c28;color:white}#studio .demoChoices button:disabled{opacity:.5}.demoGraph{margin-top:8px}
+#studio .deskLink{flex:none;border:1px solid #fc997477;color:#ffcb9c;padding:7px 12px}
+.labHead>div{flex:1}
+.rideDesk{padding:18px 2px}.rideDesk>small{color:#ffc99f;letter-spacing:2px}.rideDesk h2{margin:7px 0 14px}.rideDesk details{border-top:1px solid #ffffff26;margin-top:18px;padding-top:6px}.rideDesk summary{cursor:pointer;font-weight:bold;font-size:18px;padding:15px 0}.rideDesk select,.rideDesk a,.rideDesk button{margin-bottom:7px}
+#studio .ridePref{display:flex;gap:12px;align-items:center;font-size:16px;color:white;min-height:46px} .ridePref input{width:22px;height:22px;accent-color:#f87955}
+#fareList{width:100%;box-sizing:border-box;background:#0c1427;color:white;border:1px solid #628099;font-size:17px;border-radius:12px;padding:13px}#studio #cost{font-weight:bold;color:#80edd8;font-size:18px}
+#studio #weather{width:100%}#studio .rideDesk .metrics b{font-size:20px}.rideDesk .tripChoices{flex-wrap:wrap}
+#lensRead{position:relative;margin:6px auto;max-width:275px}#lensRead img{width:100%;max-height:220px;object-fit:contain}#lensRead strong{position:absolute;bottom:0;left:0;right:0;color:white;background:#14243cee;border-radius:10px;padding:10px;text-align:center}
+
+a.shibuyaLink{display:flex;align-items:center;gap:10px;background:#142944;color:#f5faff;font:600 15px system-ui;text-decoration:none;border-radius:12px;min-height:46px;padding:8px 12px;margin:8px 0}
+a.shibuyaLink b{color:#7afde4;font:700 14px system-ui}

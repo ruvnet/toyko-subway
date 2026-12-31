@@ -1,0 +1,13 @@
+{
+  "name": "tokyo-subway-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/verify.mjs",
+    "build:shibuya": "npm --prefix tools/shibuya run build",
+    "pack:offline": "node tests/pack.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

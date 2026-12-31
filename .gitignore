@@ -29,3 +29,5 @@ tools/shibuya/*.glb
 tools/shibuya/*.b3dm
 tools/shibuya/node_modules/
 # dist/ contains the shipped application and must stay tracked.
+tests/ocr/*.png
+tests/ocr/*.pgm

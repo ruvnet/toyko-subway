@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Test signs</title><body><h1>Camera fixture test</h1><output>Reading…</output>
+<script type="module">
+import {readSign,dispose,prepare} from '../../dist/ocr/scan.js';
+const o=document.querySelector('output');
+try{await prepare();o.textContent='ready · ';
+for(let key of ['G18_2','I02_1','A18_1']){
+const img=new Image();img.src=key+'.png';await img.decode();const c=document.createElement('canvas');c.width=c.height=520;const n=Math.min(img.width,img.height);c.getContext('2d').drawImage(img,(img.width-n)/2,(img.height-n)/2,n,n,0,0,520,520);
+let res=await readSign(c);if(!/^[A-Z][0-9]{2}$/.test(res)){const small=document.createElement('canvas');small.width=small.height=240;const g=small.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(c,0,0,240,240);res=await readSign(small)}
+o.textContent+=key+'='+res+' ';}dispose();o.textContent+='done'
+}catch(e){o.textContent+=String(e)}
+</script></body>

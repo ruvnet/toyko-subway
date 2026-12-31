@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Shibuya Crossing • 86 m walk</title>
+  <desc id="desc">A stylized view of the five zebra crossings near Shibuya Station. Follow the mint path from the Hachikō Exit across the diagonal crossing to QFRONT. This is an illustrative preview.</desc>
+  <defs>
+    <linearGradient id="midnight" x2="0.9" y2="1">
+      <stop stop-color="#131f33"/><stop offset="1" stop-color="#06132a"/>
+    </linearGradient>
+    <linearGradient id="asphalt" x1="0.2" y1="1" x2="0.85" y2="0">
+      <stop stop-color="#172535"/><stop offset=".52" stop-color="#273e52"/><stop offset="1" stop-color="#152b43"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#071427"/><stop offset=".23" stop-color="#071427" stop-opacity=".98"/><stop offset=".43" stop-color="#071427" stop-opacity=".15"/><stop offset=".65" stop-color="#071427" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aqua"><stop stop-color="#44ffe6" stop-opacity=".42"/><stop offset="1" stop-color="#44ffe6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amber"><stop stop-color="#ffae43" stop-opacity=".58"/><stop offset="1" stop-color="#ffae43" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rose"><stop stop-color="#ff417a" stop-opacity=".45"/><stop offset="1" stop-color="#ff417a" stop-opacity="0"/></radialGradient>
+    <pattern id="paving" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+      <path stroke="#93c2d7" opacity=".19" fill="none" stroke-width=".13" d="M0 3.6V0H3.6"/>
+    </pattern>
+    <pattern id="roof" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#81abd0" opacity=".18" stroke-width=".12" fill="none" d="M0 5V0H5M1 5V0"/>
+    </pattern>
+    <pattern id="grit" width="3.9" height="2.3" patternUnits="userSpaceOnUse"><path fill="#8db4ca" opacity=".14" d="M1.2 1.2h.16v.2h-.16zM3 .1h.6v.15H3zM.1 2h.4v.1H.1z"/></pattern>
+    <g id="taxi">
+      <rect x="-2.5" y="-1.05" width="5.1" height="2.36" rx=".48" fill="#091222"/>
+      <rect x="-2.4" y="-1.1" width="4.8" height="2.08" rx=".4" fill="currentColor"/>
+      <path d="M-1.92-.86H1.6V.76H-1.92L-1.55 0Z" fill="#0e2337"/>
+      <rect x="-1.07" y="-.68" width="1.86" height="1.27" rx=".18" fill="currentColor"/>
+      <path d="M2.11-.98h.26v.47h-.26zM2.11.44h.26v.47h-.26z" fill="#ffffdd"/>
+      <path d="M-2.4-.9h.3v.48h-.3zM-2.4.38h.3v.48h-.3z" fill="#ff5569"/>
+    </g>
+    <g id="tree">
+      <circle r="2.08" cy=".64" fill="#061628" opacity=".82"/>
+      <circle r="1.83" fill="#165061"/>
+      <circle r="1.3" cx="-.5" cy="-.64" fill="#227470"/>
+      <circle r=".82" cx=".56" cy="-.38" fill="#279284"/>
+      <circle r=".56" cx="-.82" cy="-1" fill="#66b39c"/>
+    </g>
+    <g id="walker">
+      <ellipse rx=".37" ry=".79" cy=".39" fill="#091223" opacity=".6"/>
+      <ellipse rx=".41" ry=".29" fill="currentColor" stroke="#152439" stroke-width=".09"/>
+      <circle r=".21" fill="#132235" cy="-.07"/>
+    </g>
+    <g id="lamp">
+      <circle r="5.2" fill="url(#amber)"/>
+      <circle r=".43" fill="#fff1a7"/>
+    </g>
+    <g id="destination">
+      <circle r="13" fill="#071527" stroke="#fcf5de" stroke-width="3"/>
+      <circle r="6" fill="#5bf9d7"/>
+    </g>
+    <path id="route" d="M47.4 30.6 35.8 28.9 21.4 24.3 14.1 13.7 6.5 2 -3.4 -13.1 -8.9 -18 -10 -24.5"/>
+    <clipPath id="screen"><rect width="1200" height="500" rx="24"/></clipPath>
+    <style>
+      text{font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+      @media (prefers-reduced-motion:no-preference) {
+        .marker { animation:route-progress 12s linear infinite }
+        .pulse { animation:heartbeat 2s ease-out infinite }
+        .signal { animation:signal-light 4s ease-in-out alternate infinite }
+      }
+      @keyframes heartbeat { 0% {transform:scale(.72);opacity:.88} 100% {transform:scale(1.75);opacity:0} }
+      @keyframes signal-light { from{opacity:.28} to{opacity:.83} }
+      @keyframes route-progress {
+        5.0% {transform:translate(274.03px,191.62px);opacity:1}
+        17.04% {transform:translate(196.31px,180.23px);opacity:1}
+        32.57% {transform:translate(99.83px,149.41px);opacity:1}
+        45.79% {transform:translate(50.92px,78.39px);opacity:1}
+        60.12% {transform:translate(0.00px,0.00px);opacity:1}
+        78.66% {transform:translate(-66.33px,-101.17px);opacity:1}
+        86.23% {transform:translate(-103.18px,-134.00px);opacity:1}
+        93.0% {transform:translate(-110.55px,-177.55px);opacity:1}
+        0% {transform:translate(274.03px,191.62px);opacity:0}
+        100% {transform:translate(-110.55px,-177.55px);opacity:0}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1200" height="500" fill="url(#midnight)"/>
+    <!-- Geometry uses local metres east and south of the scene origin. -->
+    <g transform="translate(735 220) scale(6.7)">
+      <rect x="-113" y="-34" width="184" height="77" fill="#203751"/>
+      <rect x="-113" y="-34" width="184" height="77" fill="url(#paving)"/>
+      <path d="M-116 -14 -30 -12 -19 -11 -66 -50 -38 -50 -9 -23 2 -20 11 -45 26 -45 19 -13 25 -6 80 -3 80 17 27 13 19 15 14 20 5 50 -14 50 -5 20 -19 16 -26 8 -116 3Z" fill="url(#asphalt)" stroke="#6a879f" stroke-width=".36"/>
+      <path d="M-116 -14 -30 -12 -19 -11 -66 -50 -38 -50 -9 -23 2 -20 11 -45 26 -45 19 -13 25 -6 80 -3 80 17 27 13 19 15 14 20 5 50 -14 50 -5 20 -19 16 -26 8 -116 3Z" fill="url(#grit)"/>
+      <g fill="none" stroke="#f2ba62" stroke-width=".26">
+        <path d="M-106 -6 -59 -6 -31 -4M30 4 83 8M5 25 0 45M14 -24 21 -49M-23 -21 -49 -43"/>
+      </g>
+      <g stroke="#d1dde7" opacity=".76" stroke-width=".25" stroke-dasharray="2 2" fill="none">
+        <path d="M-31 -8 -69 -10 -95 -10M-31 .6 -72 -1 -95 -2M31 0 81 4M31 9 81 13M1 25 -4 46M9 26 3 48M19 -23 24 -45M10 -24 16 -46M-20 -24 -47 -48M-27 -19 -53 -42"/>
+      </g>
+      <path d="M-31 -11 -32 6M31 -3 30 12M-2 24 12 27M6 -25 21 -22M-27 -16 -18 -27" fill="none" stroke="#d1dde7" stroke-width=".62" opacity=".92"/>
+      <g opacity=".85">
+        <circle cx="36" cy="-11" r="17" fill="url(#rose)"/>
+        <circle cx="9" cy="36" r="19" fill="url(#aqua)"/>
+        <circle cx="-18" cy="-22" r="20" fill="url(#aqua)"/>
+        <circle cx="-37" cy="10" r="18" fill="url(#rose)"/>
+      </g>
+      <g>
+        <path d="M-85 -20 -39 -23 -32 -29 -58 -52 -85 -54Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-85 -20 -39 -23 -32 -29 -58 -52 -85 -54Z" fill="#172739" stroke="#456480" stroke-width=".5"/>
+        <path d="M-85 -20 -39 -23 -32 -29 -58 -52 -85 -54Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-15 -31 -29 -43 4 -50 1 -31 -8 -29Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-15 -31 -29 -43 4 -50 1 -31 -8 -29Z" fill="#263d57" stroke="#456480" stroke-width=".5"/>
+        <path d="M-15 -31 -29 -43 4 -50 1 -31 -8 -29Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M32 -10 26 -20 35 -65 52 -64 50 -10Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M32 -10 26 -20 35 -65 52 -64 50 -10Z" fill="#15283c" stroke="#456480" stroke-width=".5"/>
+        <path d="M32 -10 26 -20 35 -65 52 -64 50 -10Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M54 -11 57 -51 75 -50 75 -11Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M54 -11 57 -51 75 -50 75 -11Z" fill="#203750" stroke="#456480" stroke-width=".5"/>
+        <path d="M54 -11 57 -51 75 -50 75 -11Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-76 9 -46 10 -36 22 -43 56 -80 55Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-76 9 -46 10 -36 22 -43 56 -80 55Z" fill="#172739" stroke="#456480" stroke-width=".5"/>
+        <path d="M-76 9 -46 10 -36 22 -43 56 -80 55Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-46 10 -34 11 -28 16 -27 27 -34 27 -34 19Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-46 10 -34 11 -28 16 -27 27 -34 27 -34 19Z" fill="#263d57" stroke="#456480" stroke-width=".5"/>
+        <path d="M-46 10 -34 11 -28 16 -27 27 -34 27 -34 19Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-35 30 -25 31 -30 52 -38 50Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-35 30 -25 31 -30 52 -38 50Z" fill="#15283c" stroke="#456480" stroke-width=".5"/>
+        <path d="M-35 30 -25 31 -30 52 -38 50Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-25 23 -11 26 -17 51 -25 43 -22 33 -26 32Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-25 23 -11 26 -17 51 -25 43 -22 33 -26 32Z" fill="#203750" stroke="#456480" stroke-width=".5"/>
+        <path d="M-25 23 -11 26 -17 51 -25 43 -22 33 -26 32Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M47 19 73 21 76 52 50 51 50 35 45 33 45 26Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M47 19 73 21 76 52 50 51 50 35 45 33 45 26Z" fill="#172739" stroke="#456480" stroke-width=".5"/>
+        <path d="M47 19 73 21 76 52 50 51 50 35 45 33 45 26Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M22 39 41 39 43 53 25 55Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M22 39 41 39 43 53 25 55Z" fill="#263d57" stroke="#456480" stroke-width=".5"/>
+        <path d="M22 39 41 39 43 53 25 55Z" fill="url(#roof)"/>
+      </g>
+      <g>
+        <path d="M-94 14 -81 12 -86 47 -95 46Z" transform="translate(.8 1.6)" fill="#0b1a2f" stroke="#081525" stroke-width=".6"/>
+        <path d="M-94 14 -81 12 -86 47 -95 46Z" fill="#15283c" stroke="#456480" stroke-width=".5"/>
+        <path d="M-94 14 -81 12 -86 47 -95 46Z" fill="url(#roof)"/>
+      </g>
+      <g stroke-width=".66" stroke-linecap="round" fill="none">
+        <path d="M-64 -19.5 -39 -22.5 -32 -28" stroke="#f49c5a"/>
+        <path d="M-52 10 -46 10 -38 20" stroke="#f5769d"/>
+        <path d="M-15 -30 -9 -28 1 -30" stroke="#4deded"/>
+        <path d="M26 -20 32 -10 49 -10" stroke="#f5769d"/>
+        <path d="M54 -10 71 -10M47 19 69 21" stroke="#8c9ffc"/>
+        <path d="M-11 26 -16 46M-35 30 -25 31" stroke="#4deded"/>
+      </g>
+      <g opacity=".93" stroke-width=".45" stroke="#44617e" fill="#0c1c32">
+        <path d="M35 -28h12v9H35zM39 -17h8v4h-8zM56 -30h11v16H56zM-67 14h16v10h-16zM-63 29h13v10h-13zM-55 -33h11v6h-11zM-20 28l6 1 -3 8 -4 -1zM55 24h9v8h-9z"/>
+      </g>
+      <g fill="#27405a" stroke="#4f7590" stroke-width=".24">
+        <circle cx="38" cy="-23.5" r="2"/><circle cx="43.5" cy="-23.5" r="2"/>
+        <circle cx="61" cy="-25" r="3"/><circle cx="61" cy="-18" r="2"/>
+        <circle cx="-53" cy="32" r="2"/><circle cx="59" cy="28" r="2.8"/>
+      </g>
+      <use xlink:href="#taxi" color="#ffae47" transform="translate(-35 -7) rotate(3)"/>
+      <use xlink:href="#taxi" color="#bcd4e2" transform="translate(-42 -7) rotate(3)"/>
+      <use xlink:href="#taxi" color="#7295b6" transform="translate(-50 -8) rotate(3)"/>
+      <use xlink:href="#taxi" color="#83acc3" transform="translate(-37 -1) rotate(183)"/>
+      <use xlink:href="#taxi" color="#f5b95c" transform="translate(-51 -1) rotate(183)"/>
+      <use xlink:href="#taxi" color="#ffbe53" transform="translate(35 6.8) rotate(184)"/>
+      <use xlink:href="#taxi" color="#b2cfdf" transform="translate(42 7.4) rotate(184)"/>
+      <use xlink:href="#taxi" color="#768caf" transform="translate(49 7.9) rotate(184)"/>
+      <use xlink:href="#taxi" color="#9dacbb" transform="translate(56 8.3) rotate(184)"/>
+      <use xlink:href="#taxi" color="#8191c3" transform="translate(35 10.2) rotate(184)"/>
+      <use xlink:href="#taxi" color="#f0eee1" transform="translate(43 10.8) rotate(184)"/>
+      <use xlink:href="#taxi" color="#f5c154" transform="translate(38 2.3) rotate(4)"/>
+      <use xlink:href="#taxi" color="#84a9c1" transform="translate(51 3) rotate(4)"/>
+      <use xlink:href="#taxi" color="#f0eee1" transform="translate(17 -27) rotate(102)"/>
+      <use xlink:href="#taxi" color="#f3b35c" transform="translate(12 -30) rotate(282)"/>
+      <use xlink:href="#taxi" color="#f0eee1" transform="translate(8 30) rotate(-75)"/>
+      <use xlink:href="#taxi" color="#688ba8" transform="translate(6 38) rotate(-75)"/>
+      <use xlink:href="#taxi" color="#ffb751" transform="translate(1 33) rotate(106)"/>
+      <use xlink:href="#taxi" color="#b4cad9" transform="translate(-28 -24) rotate(40)"/>
+      <use xlink:href="#tree" transform="translate(-37 -17) scale(0.85)"/>
+      <use xlink:href="#tree" transform="translate(-44 -17) scale(0.90)"/>
+      <use xlink:href="#tree" transform="translate(-49 -17) scale(0.87)"/>
+      <use xlink:href="#tree" transform="translate(-60 -18) scale(0.88)"/>
+      <use xlink:href="#tree" transform="translate(-58 7) scale(0.87)"/>
+      <use xlink:href="#tree" transform="translate(-46 7) scale(0.97)"/>
+      <use xlink:href="#tree" transform="translate(-38 9) scale(0.81)"/>
+      <use xlink:href="#tree" transform="translate(-22 20) scale(0.96)"/>
+      <use xlink:href="#tree" transform="translate(-29 31) scale(0.70)"/>
+      <use xlink:href="#tree" transform="translate(-14 23) scale(0.82)"/>
+      <use xlink:href="#tree" transform="translate(15 32) scale(0.84)"/>
+      <use xlink:href="#tree" transform="translate(19 36) scale(0.76)"/>
+      <use xlink:href="#tree" transform="translate(26 34) scale(1.00)"/>
+      <use xlink:href="#tree" transform="translate(33 37) scale(0.83)"/>
+      <use xlink:href="#tree" transform="translate(36 30) scale(1.02)"/>
+      <use xlink:href="#tree" transform="translate(42 25) scale(1.09)"/>
+      <use xlink:href="#tree" transform="translate(36 17) scale(0.80)"/>
+      <use xlink:href="#tree" transform="translate(29 17) scale(1.07)"/>
+      <use xlink:href="#tree" transform="translate(40 -6) scale(1.03)"/>
+      <use xlink:href="#tree" transform="translate(47 -6) scale(0.97)"/>
+      <use xlink:href="#tree" transform="translate(55 -7) scale(0.71)"/>
+      <use xlink:href="#tree" transform="translate(25 -14) scale(0.89)"/>
+      <use xlink:href="#tree" transform="translate(24 -25) scale(0.96)"/>
+      <use xlink:href="#lamp" x="-32" y="-10"/>
+      <use xlink:href="#lamp" x="-32" y="6"/>
+      <use xlink:href="#lamp" x="-47" y="-16"/>
+      <use xlink:href="#lamp" x="-47" y="6"/>
+      <use xlink:href="#lamp" x="-19" y="12"/>
+      <use xlink:href="#lamp" x="-11" y="-20"/>
+      <use xlink:href="#lamp" x="3" y="-25"/>
+      <use xlink:href="#lamp" x="21" y="-21"/>
+      <use xlink:href="#lamp" x="29" y="-6"/>
+      <use xlink:href="#lamp" x="31" y="15"/>
+      <use xlink:href="#lamp" x="46" y="15"/>
+      <use xlink:href="#lamp" x="16" y="22"/>
+      <use xlink:href="#lamp" x="26" y="32"/>
+      <use xlink:href="#lamp" x="6" y="41"/>
+      <use xlink:href="#lamp" x="20" y="39"/>
+      <use xlink:href="#lamp" x="54" y="-4"/>
+      <g transform="translate(14.1 13.7) rotate(-123.14)">
+        <path d="M.25 0H32.01" fill="none" stroke="#fff5d9" stroke-opacity=".95" stroke-width="7" stroke-dasharray=".65 .6"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(0.50 -1.80) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(2.29 2.19) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(3.96 -2.20) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(5.34 2.48) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(6.81 -3.30) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(9.30 1.82) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(10.63 -1.98) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(11.90 2.75) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(14.91 -2.24) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(15.19 3.03) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(18.19 -2.26) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(18.66 2.66) rotate(90)"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(21.41 -3.19) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(21.96 1.44) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(24.26 -1.99) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(26.40 2.98) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(28.06 -2.98) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(29.18 2.77) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(30.53 -1.37) rotate(90)"/>
+      </g>
+      <g transform="translate(4.7 -19.1) rotate(11.53)">
+        <path d="M.25 0H15.00" fill="none" stroke="#fff5d9" stroke-opacity=".95" stroke-width="6" stroke-dasharray=".65 .6"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(0.08 -2.61) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(2.81 2.76) rotate(90)"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(3.59 -2.31) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(5.40 2.22) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(7.54 -2.73) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(9.40 1.75) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(10.07 -2.05) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(12.45 1.74) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(13.39 -1.65) rotate(90)"/>
+      </g>
+      <g transform="translate(-23.3 -11.4) rotate(101.12)">
+        <path d="M.25 0H17.63" fill="none" stroke="#fff5d9" stroke-opacity=".95" stroke-width="7" stroke-dasharray=".65 .6"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(0.41 -3.28) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(1.77 1.78) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(4.22 -1.92) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(5.50 3.03) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(6.61 -1.61) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(8.71 1.80) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(10.20 -2.34) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(12.60 1.77) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(14.18 -2.33) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(14.90 1.60) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(17.23 -2.92) rotate(90)"/>
+      </g>
+      <g transform="translate(23 12.5) rotate(-81.97)">
+        <path d="M.25 0H16.46" fill="none" stroke="#fff5d9" stroke-opacity=".95" stroke-width="6" stroke-dasharray=".65 .6"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(0.82 -2.15) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(1.99 2.01) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(4.10 -1.47) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(6.57 1.51) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(7.10 -2.04) rotate(90)"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(9.43 1.43) rotate(90)"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(10.75 -1.50) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(12.19 1.94) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(13.48 -1.66) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(15.85 1.68) rotate(90)"/>
+      </g>
+      <g transform="translate(-18.4 15.1) rotate(11.70)">
+        <path d="M.25 0H28.59" fill="none" stroke="#fff5d9" stroke-opacity=".95" stroke-width="7" stroke-dasharray=".65 .6"/>
+        <use xlink:href="#walker" color="#31cfd2" transform="translate(1.02 -1.76) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(3.20 1.40) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(3.46 -2.68) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(6.21 1.80) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(8.05 -2.61) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(9.52 2.63) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(11.68 -1.89) rotate(90)"/>
+        <use xlink:href="#walker" color="#eff2fa" transform="translate(12.81 2.95) rotate(90)"/>
+        <use xlink:href="#walker" color="#87a1ed" transform="translate(15.09 -2.29) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(15.73 2.78) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(18.03 -1.70) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(18.54 3.21) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(20.67 -2.66) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(23.47 1.66) rotate(90)"/>
+        <use xlink:href="#walker" color="#436897" transform="translate(25.11 -2.73) rotate(90)"/>
+        <use xlink:href="#walker" color="#fdc470" transform="translate(25.43 3.25) rotate(90)"/>
+        <use xlink:href="#walker" color="#f98887" transform="translate(27.49 -2.48) rotate(90)"/>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <use xlink:href="#route" stroke="#051726" opacity=".85" stroke-width="2.05"/>
+        <use xlink:href="#route" stroke="#22ffda" opacity=".25" stroke-width="3.6"/>
+        <use xlink:href="#route" stroke="#01c2a0" stroke-width="1.56"/>
+        <use xlink:href="#route" stroke="#8dffe1" stroke-width=".92"/>
+      </g>
+      <g fill="#f9fbff" stroke="#264862" stroke-width=".12">
+        <path d="m32 27.6 1.6 -.7 -.4 1.3 -.4 1.2zM11 9.1l1.9 1.1 -2.05 1.3zM1 -6.6l1.9 1.1 -2.1 1.3z"/>
+      </g>
+    </g>
+    <rect width="1200" height="500" fill="url(#shade)"/>
+    <use xlink:href="#destination" x="668" y="55.85"/>
+    <use xlink:href="#destination" x="1052.58" y="425.02"/>
+    <g transform="translate(778.55 233.4)"><g class="marker">
+      <circle r="43" fill="url(#aqua)" class="signal"/>
+      <circle class="pulse" r="15" stroke="#79ffdb" stroke-width="1.75" fill="none"/>
+      <circle r="10" fill="#50fcd0" stroke="#06182c" stroke-width="3"/>
+      <circle r="4" fill="#fff"/>
+    </g></g>
+    <g fill="#fffcf4" font-size="22" font-weight="700">
+      <rect x="502" y="33" width="140" height="44" rx="12" fill="#08172a" stroke="#456784"/>
+      <text x="572" y="63" text-anchor="middle">QFRONT</text>
+      <rect x="846" y="419" width="181" height="44" rx="12" fill="#08172a" stroke="#456784"/>
+      <text x="936" y="448" text-anchor="middle">Hachikō Exit</text>
+    </g>
+    <g transform="translate(54 0)">
+      <g transform="translate(28 88)">
+        <circle r="29" fill="#ffac44"/><circle r="22.5" fill="#fff7df"/>
+        <text text-anchor="middle" y="-3" fill="#0f1d2f" font-weight="700" font-size="17">G</text>
+        <text text-anchor="middle" y="16" fill="#0f1d2f" font-weight="800" font-size="20">01</text>
+      </g>
+      <text x="77" y="96" font-size="20" fill="#ffbe69" font-weight="700" letter-spacing="3">GINZA LINE</text>
+      <g font-size="77" font-weight="700" fill="#f9f6ed" letter-spacing="-3">
+        <text y="221">Shibuya</text>
+        <text y="303">Crossing</text>
+      </g>
+      <g transform="translate(0 365)">
+        <circle cx="5" cy="0" r="5" fill="#5ffbd8"/>
+        <path d="M10 0H75" stroke="#5ffbd8" stroke-width="3"/>
+        <circle cx="78" cy="0" r="5" fill="#071427" stroke="#5ffbd8" stroke-width="3"/>
+      </g>
+      <text y="425" font-size="27" font-weight="600" fill="#66f4d9">86 m <tspan fill="#c6d8e7" font-weight="400">walking preview</tspan></text>
+    </g>
+  </g>
+</svg>
